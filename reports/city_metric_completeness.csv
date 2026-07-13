@@ -1,0 +1,23 @@
+metric_code,metric_name,unit,category,expected_rows,observed_values,completeness_pct
+noise,Noise,dB,environment,449026.0,51702.0,11.51
+humidity,Relative humidity,percent,meteorology,449026.0,416999.0,92.87
+max_wind_speed,Maximum wind speed,m/s,meteorology,449026.0,433290.0,96.5
+precipitation,Precipitation,mm,meteorology,449026.0,434501.0,96.77
+pressure,Pressure,hPa,meteorology,449026.0,435273.0,96.94
+radiation,Solar radiation,W/m2,meteorology,449026.0,432844.0,96.4
+temperature,Temperature,C,meteorology,449026.0,432199.0,96.25
+wind_direction,Wind direction,degrees,meteorology,449026.0,435584.0,97.01
+wind_speed,Wind speed,m/s,meteorology,449026.0,433194.0,96.47
+c6h6,Benzene,ug/m3,pollutant,449026.0,46366.0,10.33
+c7h8,Toluene,ug/m3,pollutant,449026.0,46786.0,10.42
+c8h10,Xylene,ug/m3,pollutant,449026.0,46939.0,10.45
+co,Carbon monoxide,mg/m3,pollutant,449026.0,150749.0,33.57
+nh3,Ammonia,ug/m3,pollutant,449026.0,47719.0,10.63
+no,Nitric oxide,ug/m3,pollutant,449026.0,335438.0,74.7
+no2,Nitrogen dioxide,ug/m3,pollutant,449026.0,352794.0,78.57
+nox,Nitrogen oxides,ug/m3,pollutant,449026.0,335439.0,74.7
+o3,Ozone,ug/m3,pollutant,449026.0,326129.0,72.63
+pm1,PM1,ug/m3,pollutant,449026.0,74900.0,16.68
+pm10,PM10,ug/m3,pollutant,449026.0,222417.0,49.53
+pm25,PM2.5,ug/m3,pollutant,449026.0,222412.0,49.53
+so2,Sulfur dioxide,ug/m3,pollutant,449026.0,324138.0,72.19

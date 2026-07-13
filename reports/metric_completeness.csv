@@ -1,0 +1,265 @@
+station_name,metric_code,metric_name,unit,category,expected_rows,observed_values,completeness_pct
+Avda. Francia,c6h6,Benzene,ug/m3,pollutant,52608,0,0.0
+Avda. Francia,c7h8,Toluene,ug/m3,pollutant,52608,0,0.0
+Avda. Francia,c8h10,Xylene,ug/m3,pollutant,52608,0,0.0
+Avda. Francia,co,Carbon monoxide,mg/m3,pollutant,52608,49111,93.35
+Avda. Francia,humidity,Relative humidity,percent,meteorology,52608,49633,94.34
+Avda. Francia,max_wind_speed,Maximum wind speed,m/s,meteorology,52608,51558,98.0
+Avda. Francia,nh3,Ammonia,ug/m3,pollutant,52608,0,0.0
+Avda. Francia,no,Nitric oxide,ug/m3,pollutant,52608,50002,95.05
+Avda. Francia,no2,Nitrogen dioxide,ug/m3,pollutant,52608,50002,95.05
+Avda. Francia,noise,Noise,dB,environment,52608,0,0.0
+Avda. Francia,nox,Nitrogen oxides,ug/m3,pollutant,52608,50002,95.05
+Avda. Francia,o3,Ozone,ug/m3,pollutant,52608,50588,96.16
+Avda. Francia,pm1,PM1,ug/m3,pollutant,52608,0,0.0
+Avda. Francia,pm10,PM10,ug/m3,pollutant,52608,36612,69.59
+Avda. Francia,pm25,PM2.5,ug/m3,pollutant,52608,36612,69.59
+Avda. Francia,precipitation,Precipitation,mm,meteorology,52608,51688,98.25
+Avda. Francia,pressure,Pressure,hPa,meteorology,52608,51797,98.46
+Avda. Francia,radiation,Solar radiation,W/m2,meteorology,52608,51819,98.5
+Avda. Francia,so2,Sulfur dioxide,ug/m3,pollutant,52608,49522,94.13
+Avda. Francia,temperature,Temperature,C,meteorology,52608,51454,97.81
+Avda. Francia,wind_direction,Wind direction,degrees,meteorology,52608,51863,98.58
+Avda. Francia,wind_speed,Wind speed,m/s,meteorology,52608,51274,97.46
+Bulevard Sud,c6h6,Benzene,ug/m3,pollutant,52608,0,0.0
+Bulevard Sud,c7h8,Toluene,ug/m3,pollutant,52608,0,0.0
+Bulevard Sud,c8h10,Xylene,ug/m3,pollutant,52608,0,0.0
+Bulevard Sud,co,Carbon monoxide,mg/m3,pollutant,52608,0,0.0
+Bulevard Sud,humidity,Relative humidity,percent,meteorology,52608,49633,94.34
+Bulevard Sud,max_wind_speed,Maximum wind speed,m/s,meteorology,52608,51558,98.0
+Bulevard Sud,nh3,Ammonia,ug/m3,pollutant,52608,47719,90.71
+Bulevard Sud,no,Nitric oxide,ug/m3,pollutant,52608,49524,94.14
+Bulevard Sud,no2,Nitrogen dioxide,ug/m3,pollutant,52608,49524,94.14
+Bulevard Sud,noise,Noise,dB,environment,52608,0,0.0
+Bulevard Sud,nox,Nitrogen oxides,ug/m3,pollutant,52608,49525,94.14
+Bulevard Sud,o3,Ozone,ug/m3,pollutant,52608,49614,94.31
+Bulevard Sud,pm1,PM1,ug/m3,pollutant,52608,0,0.0
+Bulevard Sud,pm10,PM10,ug/m3,pollutant,52608,0,0.0
+Bulevard Sud,pm25,PM2.5,ug/m3,pollutant,52608,0,0.0
+Bulevard Sud,precipitation,Precipitation,mm,meteorology,52608,51688,98.25
+Bulevard Sud,pressure,Pressure,hPa,meteorology,52608,51797,98.46
+Bulevard Sud,radiation,Solar radiation,W/m2,meteorology,52608,51819,98.5
+Bulevard Sud,so2,Sulfur dioxide,ug/m3,pollutant,52608,50448,95.89
+Bulevard Sud,temperature,Temperature,C,meteorology,52608,51454,97.81
+Bulevard Sud,wind_direction,Wind direction,degrees,meteorology,52608,51829,98.52
+Bulevard Sud,wind_speed,Wind speed,m/s,meteorology,52608,51581,98.05
+Consellería Meteo,c6h6,Benzene,ug/m3,pollutant,52608,0,0.0
+Consellería Meteo,c7h8,Toluene,ug/m3,pollutant,52608,0,0.0
+Consellería Meteo,c8h10,Xylene,ug/m3,pollutant,52608,0,0.0
+Consellería Meteo,co,Carbon monoxide,mg/m3,pollutant,52608,0,0.0
+Consellería Meteo,humidity,Relative humidity,percent,meteorology,52608,49633,94.34
+Consellería Meteo,max_wind_speed,Maximum wind speed,m/s,meteorology,52608,51558,98.0
+Consellería Meteo,nh3,Ammonia,ug/m3,pollutant,52608,0,0.0
+Consellería Meteo,no,Nitric oxide,ug/m3,pollutant,52608,0,0.0
+Consellería Meteo,no2,Nitrogen dioxide,ug/m3,pollutant,52608,0,0.0
+Consellería Meteo,noise,Noise,dB,environment,52608,0,0.0
+Consellería Meteo,nox,Nitrogen oxides,ug/m3,pollutant,52608,0,0.0
+Consellería Meteo,o3,Ozone,ug/m3,pollutant,52608,0,0.0
+Consellería Meteo,pm1,PM1,ug/m3,pollutant,52608,0,0.0
+Consellería Meteo,pm10,PM10,ug/m3,pollutant,52608,0,0.0
+Consellería Meteo,pm25,PM2.5,ug/m3,pollutant,52608,0,0.0
+Consellería Meteo,precipitation,Precipitation,mm,meteorology,52608,51688,98.25
+Consellería Meteo,pressure,Pressure,hPa,meteorology,52608,51797,98.46
+Consellería Meteo,radiation,Solar radiation,W/m2,meteorology,52608,51819,98.5
+Consellería Meteo,so2,Sulfur dioxide,ug/m3,pollutant,52608,0,0.0
+Consellería Meteo,temperature,Temperature,C,meteorology,52608,51454,97.81
+Consellería Meteo,wind_direction,Wind direction,degrees,meteorology,52608,51829,98.52
+Consellería Meteo,wind_speed,Wind speed,m/s,meteorology,52608,51581,98.05
+Molí del Sol,c6h6,Benzene,ug/m3,pollutant,43848,0,0.0
+Molí del Sol,c7h8,Toluene,ug/m3,pollutant,43848,0,0.0
+Molí del Sol,c8h10,Xylene,ug/m3,pollutant,43848,0,0.0
+Molí del Sol,co,Carbon monoxide,mg/m3,pollutant,43848,39411,89.88
+Molí del Sol,humidity,Relative humidity,percent,meteorology,43848,41370,94.35
+Molí del Sol,max_wind_speed,Maximum wind speed,m/s,meteorology,43848,42883,97.8
+Molí del Sol,nh3,Ammonia,ug/m3,pollutant,43848,0,0.0
+Molí del Sol,no,Nitric oxide,ug/m3,pollutant,43848,42118,96.05
+Molí del Sol,no2,Nitrogen dioxide,ug/m3,pollutant,43848,42118,96.05
+Molí del Sol,noise,Noise,dB,environment,43848,0,0.0
+Molí del Sol,nox,Nitrogen oxides,ug/m3,pollutant,43848,42118,96.05
+Molí del Sol,o3,Ozone,ug/m3,pollutant,43848,43028,98.13
+Molí del Sol,pm1,PM1,ug/m3,pollutant,43848,42916,97.87
+Molí del Sol,pm10,PM10,ug/m3,pollutant,43848,42986,98.03
+Molí del Sol,pm25,PM2.5,ug/m3,pollutant,43848,42986,98.03
+Molí del Sol,precipitation,Precipitation,mm,meteorology,43848,43264,98.67
+Molí del Sol,pressure,Pressure,hPa,meteorology,43848,43116,98.33
+Molí del Sol,radiation,Solar radiation,W/m2,meteorology,43848,43129,98.36
+Molí del Sol,so2,Sulfur dioxide,ug/m3,pollutant,43848,41526,94.7
+Molí del Sol,temperature,Temperature,C,meteorology,43848,42785,97.58
+Molí del Sol,wind_direction,Wind direction,degrees,meteorology,43848,43139,98.38
+Molí del Sol,wind_speed,Wind speed,m/s,meteorology,43848,42905,97.85
+Nazaret Meteo,c6h6,Benzene,ug/m3,pollutant,17544,0,0.0
+Nazaret Meteo,c7h8,Toluene,ug/m3,pollutant,17544,0,0.0
+Nazaret Meteo,c8h10,Xylene,ug/m3,pollutant,17544,0,0.0
+Nazaret Meteo,co,Carbon monoxide,mg/m3,pollutant,17544,0,0.0
+Nazaret Meteo,humidity,Relative humidity,percent,meteorology,17544,16787,95.69
+Nazaret Meteo,max_wind_speed,Maximum wind speed,m/s,meteorology,17544,16658,94.95
+Nazaret Meteo,nh3,Ammonia,ug/m3,pollutant,17544,0,0.0
+Nazaret Meteo,no,Nitric oxide,ug/m3,pollutant,17544,0,0.0
+Nazaret Meteo,no2,Nitrogen dioxide,ug/m3,pollutant,17544,0,0.0
+Nazaret Meteo,noise,Noise,dB,environment,17544,0,0.0
+Nazaret Meteo,nox,Nitrogen oxides,ug/m3,pollutant,17544,0,0.0
+Nazaret Meteo,o3,Ozone,ug/m3,pollutant,17544,0,0.0
+Nazaret Meteo,pm1,PM1,ug/m3,pollutant,17544,0,0.0
+Nazaret Meteo,pm10,PM10,ug/m3,pollutant,17544,0,0.0
+Nazaret Meteo,pm25,PM2.5,ug/m3,pollutant,17544,0,0.0
+Nazaret Meteo,precipitation,Precipitation,mm,meteorology,17544,16941,96.56
+Nazaret Meteo,pressure,Pressure,hPa,meteorology,17544,16886,96.25
+Nazaret Meteo,radiation,Solar radiation,W/m2,meteorology,17544,15125,86.21
+Nazaret Meteo,so2,Sulfur dioxide,ug/m3,pollutant,17544,0,0.0
+Nazaret Meteo,temperature,Temperature,C,meteorology,17544,16874,96.18
+Nazaret Meteo,wind_direction,Wind direction,degrees,meteorology,17544,16884,96.24
+Nazaret Meteo,wind_speed,Wind speed,m/s,meteorology,17544,16807,95.8
+Pista Silla,c6h6,Benzene,ug/m3,pollutant,52608,46366,88.13
+Pista Silla,c7h8,Toluene,ug/m3,pollutant,52608,46786,88.93
+Pista Silla,c8h10,Xylene,ug/m3,pollutant,52608,46939,89.22
+Pista Silla,co,Carbon monoxide,mg/m3,pollutant,52608,48305,91.82
+Pista Silla,humidity,Relative humidity,percent,meteorology,52608,49633,94.34
+Pista Silla,max_wind_speed,Maximum wind speed,m/s,meteorology,52608,51558,98.0
+Pista Silla,nh3,Ammonia,ug/m3,pollutant,52608,0,0.0
+Pista Silla,no,Nitric oxide,ug/m3,pollutant,52608,51128,97.19
+Pista Silla,no2,Nitrogen dioxide,ug/m3,pollutant,52608,51128,97.19
+Pista Silla,noise,Noise,dB,environment,52608,51702,98.28
+Pista Silla,nox,Nitrogen oxides,ug/m3,pollutant,52608,51128,97.19
+Pista Silla,o3,Ozone,ug/m3,pollutant,52608,48690,92.55
+Pista Silla,pm1,PM1,ug/m3,pollutant,52608,15942,30.3
+Pista Silla,pm10,PM10,ug/m3,pollutant,52608,51213,97.35
+Pista Silla,pm25,PM2.5,ug/m3,pollutant,52608,51214,97.35
+Pista Silla,precipitation,Precipitation,mm,meteorology,52608,51688,98.25
+Pista Silla,pressure,Pressure,hPa,meteorology,52608,51797,98.46
+Pista Silla,radiation,Solar radiation,W/m2,meteorology,52608,51819,98.5
+Pista Silla,so2,Sulfur dioxide,ug/m3,pollutant,52608,49368,93.84
+Pista Silla,temperature,Temperature,C,meteorology,52608,51454,97.81
+Pista Silla,wind_direction,Wind direction,degrees,meteorology,52608,51829,98.52
+Pista Silla,wind_speed,Wind speed,m/s,meteorology,52608,51581,98.05
+Politécnico,c6h6,Benzene,ug/m3,pollutant,52608,0,0.0
+Politécnico,c7h8,Toluene,ug/m3,pollutant,52608,0,0.0
+Politécnico,c8h10,Xylene,ug/m3,pollutant,52608,0,0.0
+Politécnico,co,Carbon monoxide,mg/m3,pollutant,52608,0,0.0
+Politécnico,humidity,Relative humidity,percent,meteorology,52608,49633,94.34
+Politécnico,max_wind_speed,Maximum wind speed,m/s,meteorology,52608,51558,98.0
+Politécnico,nh3,Ammonia,ug/m3,pollutant,52608,0,0.0
+Politécnico,no,Nitric oxide,ug/m3,pollutant,52608,50653,96.28
+Politécnico,no2,Nitrogen dioxide,ug/m3,pollutant,52608,50652,96.28
+Politécnico,noise,Noise,dB,environment,52608,0,0.0
+Politécnico,nox,Nitrogen oxides,ug/m3,pollutant,52608,50654,96.29
+Politécnico,o3,Ozone,ug/m3,pollutant,52608,50955,96.86
+Politécnico,pm1,PM1,ug/m3,pollutant,52608,15575,29.61
+Politécnico,pm10,PM10,ug/m3,pollutant,52608,50102,95.24
+Politécnico,pm25,PM2.5,ug/m3,pollutant,52608,50102,95.24
+Politécnico,precipitation,Precipitation,mm,meteorology,52608,51688,98.25
+Politécnico,pressure,Pressure,hPa,meteorology,52608,51797,98.46
+Politécnico,radiation,Solar radiation,W/m2,meteorology,52608,51819,98.5
+Politécnico,so2,Sulfur dioxide,ug/m3,pollutant,52608,50717,96.41
+Politécnico,temperature,Temperature,C,meteorology,52608,51454,97.81
+Politécnico,wind_direction,Wind direction,degrees,meteorology,52608,51829,98.52
+Politécnico,wind_speed,Wind speed,m/s,meteorology,52608,51581,98.05
+Puerto Moll Trans. Ponent,c6h6,Benzene,ug/m3,pollutant,8760,0,0.0
+Puerto Moll Trans. Ponent,c7h8,Toluene,ug/m3,pollutant,8760,0,0.0
+Puerto Moll Trans. Ponent,c8h10,Xylene,ug/m3,pollutant,8760,0,0.0
+Puerto Moll Trans. Ponent,co,Carbon monoxide,mg/m3,pollutant,8760,7928,90.5
+Puerto Moll Trans. Ponent,humidity,Relative humidity,percent,meteorology,8760,6946,79.29
+Puerto Moll Trans. Ponent,max_wind_speed,Maximum wind speed,m/s,meteorology,8760,7208,82.28
+Puerto Moll Trans. Ponent,nh3,Ammonia,ug/m3,pollutant,8760,0,0.0
+Puerto Moll Trans. Ponent,no,Nitric oxide,ug/m3,pollutant,8760,8286,94.59
+Puerto Moll Trans. Ponent,no2,Nitrogen dioxide,ug/m3,pollutant,8760,8286,94.59
+Puerto Moll Trans. Ponent,noise,Noise,dB,environment,8760,0,0.0
+Puerto Moll Trans. Ponent,nox,Nitrogen oxides,ug/m3,pollutant,8760,8286,94.59
+Puerto Moll Trans. Ponent,o3,Ozone,ug/m3,pollutant,8760,8183,93.41
+Puerto Moll Trans. Ponent,pm1,PM1,ug/m3,pollutant,8760,0,0.0
+Puerto Moll Trans. Ponent,pm10,PM10,ug/m3,pollutant,8760,8339,95.19
+Puerto Moll Trans. Ponent,pm25,PM2.5,ug/m3,pollutant,8760,8339,95.19
+Puerto Moll Trans. Ponent,precipitation,Precipitation,mm,meteorology,8760,7217,82.39
+Puerto Moll Trans. Ponent,pressure,Pressure,hPa,meteorology,8760,7196,82.15
+Puerto Moll Trans. Ponent,radiation,Solar radiation,W/m2,meteorology,8760,6343,72.41
+Puerto Moll Trans. Ponent,so2,Sulfur dioxide,ug/m3,pollutant,8760,8478,96.78
+Puerto Moll Trans. Ponent,temperature,Temperature,C,meteorology,8760,7174,81.89
+Puerto Moll Trans. Ponent,wind_direction,Wind direction,degrees,meteorology,8760,7217,82.39
+Puerto Moll Trans. Ponent,wind_speed,Wind speed,m/s,meteorology,8760,7099,81.04
+Puerto Valencia,c6h6,Benzene,ug/m3,pollutant,26304,0,0.0
+Puerto Valencia,c7h8,Toluene,ug/m3,pollutant,26304,0,0.0
+Puerto Valencia,c8h10,Xylene,ug/m3,pollutant,26304,0,0.0
+Puerto Valencia,co,Carbon monoxide,mg/m3,pollutant,26304,3233,12.29
+Puerto Valencia,humidity,Relative humidity,percent,meteorology,26304,25205,95.82
+Puerto Valencia,max_wind_speed,Maximum wind speed,m/s,meteorology,26304,25682,97.64
+Puerto Valencia,nh3,Ammonia,ug/m3,pollutant,26304,0,0.0
+Puerto Valencia,no,Nitric oxide,ug/m3,pollutant,26304,3689,14.02
+Puerto Valencia,no2,Nitrogen dioxide,ug/m3,pollutant,26304,21048,80.02
+Puerto Valencia,noise,Noise,dB,environment,26304,0,0.0
+Puerto Valencia,nox,Nitrogen oxides,ug/m3,pollutant,26304,3689,14.02
+Puerto Valencia,o3,Ozone,ug/m3,pollutant,26304,19792,75.24
+Puerto Valencia,pm1,PM1,ug/m3,pollutant,26304,467,1.78
+Puerto Valencia,pm10,PM10,ug/m3,pollutant,26304,2272,8.64
+Puerto Valencia,pm25,PM2.5,ug/m3,pollutant,26304,2272,8.64
+Puerto Valencia,precipitation,Precipitation,mm,meteorology,26304,25564,97.19
+Puerto Valencia,pressure,Pressure,hPa,meteorology,26304,25759,97.93
+Puerto Valencia,radiation,Solar radiation,W/m2,meteorology,26304,25780,98.01
+Puerto Valencia,so2,Sulfur dioxide,ug/m3,pollutant,26304,20933,79.58
+Puerto Valencia,temperature,Temperature,C,meteorology,26304,25557,97.16
+Puerto Valencia,wind_direction,Wind direction,degrees,meteorology,26304,25789,98.04
+Puerto Valencia,wind_speed,Wind speed,m/s,meteorology,26304,25690,97.67
+Puerto llit antic Túria,c6h6,Benzene,ug/m3,pollutant,8760,0,0.0
+Puerto llit antic Túria,c7h8,Toluene,ug/m3,pollutant,8760,0,0.0
+Puerto llit antic Túria,c8h10,Xylene,ug/m3,pollutant,8760,0,0.0
+Puerto llit antic Túria,co,Carbon monoxide,mg/m3,pollutant,8760,2761,31.52
+Puerto llit antic Túria,humidity,Relative humidity,percent,meteorology,8760,3200,36.53
+Puerto llit antic Túria,max_wind_speed,Maximum wind speed,m/s,meteorology,8760,4014,45.82
+Puerto llit antic Túria,nh3,Ammonia,ug/m3,pollutant,8760,0,0.0
+Puerto llit antic Túria,no,Nitric oxide,ug/m3,pollutant,8760,3913,44.67
+Puerto llit antic Túria,no2,Nitrogen dioxide,ug/m3,pollutant,8760,3913,44.67
+Puerto llit antic Túria,noise,Noise,dB,environment,8760,0,0.0
+Puerto llit antic Túria,nox,Nitrogen oxides,ug/m3,pollutant,8760,3913,44.67
+Puerto llit antic Túria,o3,Ozone,ug/m3,pollutant,8760,3856,44.02
+Puerto llit antic Túria,pm1,PM1,ug/m3,pollutant,8760,0,0.0
+Puerto llit antic Túria,pm10,PM10,ug/m3,pollutant,8760,4017,45.86
+Puerto llit antic Túria,pm25,PM2.5,ug/m3,pollutant,8760,4017,45.86
+Puerto llit antic Túria,precipitation,Precipitation,mm,meteorology,8760,4051,46.24
+Puerto llit antic Túria,pressure,Pressure,hPa,meteorology,8760,4012,45.8
+Puerto llit antic Túria,radiation,Solar radiation,W/m2,meteorology,8760,4013,45.81
+Puerto llit antic Túria,so2,Sulfur dioxide,ug/m3,pollutant,8760,3885,44.35
+Puerto llit antic Túria,temperature,Temperature,C,meteorology,8760,3774,43.08
+Puerto llit antic Túria,wind_direction,Wind direction,degrees,meteorology,8760,4014,45.82
+Puerto llit antic Túria,wind_speed,Wind speed,m/s,meteorology,8760,4014,45.82
+Valencia Centro,c6h6,Benzene,ug/m3,pollutant,28162,0,0.0
+Valencia Centro,c7h8,Toluene,ug/m3,pollutant,28162,0,0.0
+Valencia Centro,c8h10,Xylene,ug/m3,pollutant,28162,0,0.0
+Valencia Centro,co,Carbon monoxide,mg/m3,pollutant,28162,0,0.0
+Valencia Centro,humidity,Relative humidity,percent,meteorology,28162,25693,91.23
+Valencia Centro,max_wind_speed,Maximum wind speed,m/s,meteorology,28162,27497,97.64
+Valencia Centro,nh3,Ammonia,ug/m3,pollutant,28162,0,0.0
+Valencia Centro,no,Nitric oxide,ug/m3,pollutant,28162,26871,95.42
+Valencia Centro,no2,Nitrogen dioxide,ug/m3,pollutant,28162,26870,95.41
+Valencia Centro,noise,Noise,dB,environment,28162,0,0.0
+Valencia Centro,nox,Nitrogen oxides,ug/m3,pollutant,28162,26871,95.42
+Valencia Centro,o3,Ozone,ug/m3,pollutant,28162,0,0.0
+Valencia Centro,pm1,PM1,ug/m3,pollutant,28162,0,0.0
+Valencia Centro,pm10,PM10,ug/m3,pollutant,28162,26876,95.43
+Valencia Centro,pm25,PM2.5,ug/m3,pollutant,28162,26870,95.41
+Valencia Centro,precipitation,Precipitation,mm,meteorology,28162,27336,97.07
+Valencia Centro,pressure,Pressure,hPa,meteorology,28162,27522,97.73
+Valencia Centro,radiation,Solar radiation,W/m2,meteorology,28162,27540,97.79
+Valencia Centro,so2,Sulfur dioxide,ug/m3,pollutant,28162,0,0.0
+Valencia Centro,temperature,Temperature,C,meteorology,28162,27311,96.98
+Valencia Centro,wind_direction,Wind direction,degrees,meteorology,28162,27533,97.77
+Valencia Centro,wind_speed,Wind speed,m/s,meteorology,28162,27500,97.65
+Viveros,c6h6,Benzene,ug/m3,pollutant,52608,0,0.0
+Viveros,c7h8,Toluene,ug/m3,pollutant,52608,0,0.0
+Viveros,c8h10,Xylene,ug/m3,pollutant,52608,0,0.0
+Viveros,co,Carbon monoxide,mg/m3,pollutant,52608,0,0.0
+Viveros,humidity,Relative humidity,percent,meteorology,52608,49633,94.34
+Viveros,max_wind_speed,Maximum wind speed,m/s,meteorology,52608,51558,98.0
+Viveros,nh3,Ammonia,ug/m3,pollutant,52608,0,0.0
+Viveros,no,Nitric oxide,ug/m3,pollutant,52608,49254,93.62
+Viveros,no2,Nitrogen dioxide,ug/m3,pollutant,52608,49253,93.62
+Viveros,noise,Noise,dB,environment,52608,0,0.0
+Viveros,nox,Nitrogen oxides,ug/m3,pollutant,52608,49253,93.62
+Viveros,o3,Ozone,ug/m3,pollutant,52608,51423,97.75
+Viveros,pm1,PM1,ug/m3,pollutant,52608,0,0.0
+Viveros,pm10,PM10,ug/m3,pollutant,52608,0,0.0
+Viveros,pm25,PM2.5,ug/m3,pollutant,52608,0,0.0
+Viveros,precipitation,Precipitation,mm,meteorology,52608,51688,98.25
+Viveros,pressure,Pressure,hPa,meteorology,52608,51797,98.46
+Viveros,radiation,Solar radiation,W/m2,meteorology,52608,51819,98.5
+Viveros,so2,Sulfur dioxide,ug/m3,pollutant,52608,49261,93.64
+Viveros,temperature,Temperature,C,meteorology,52608,51454,97.81
+Viveros,wind_direction,Wind direction,degrees,meteorology,52608,51829,98.52
+Viveros,wind_speed,Wind speed,m/s,meteorology,52608,51581,98.05

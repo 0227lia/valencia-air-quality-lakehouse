@@ -1,0 +1,219 @@
+{
+  "source": {
+    "source_url": "https://opendata.vlci.valencia.es/dataset/b5c2656c-6c1c-413d-a56e-549e52220502/resource/93438700-3338-4dbf-a8ff-1c6dca337cd9/download/rvvcca.-datos-horarios-valencia-2016-2021-curt-cas.csv",
+    "source_type": "official_public_distribution",
+    "retrieved_at": "2026-07-13T01:57:32.152908+00:00",
+    "file_name": "air_quality_valencia.csv",
+    "bytes": 47877130,
+    "sha256": "3b816c2dcd681d95434530ebb514c04f3a09e41edf8fe10814ec22193a96eeff",
+    "last_modified": "Thu, 02 Apr 2026 06:22:19 GMT",
+    "etag": "\"1775110939.955603-47877130-1834750653\""
+  },
+  "warehouse": {
+    "source_rows": 449026,
+    "measurement_rows": 6037812,
+    "stations": 12,
+    "metrics": 22,
+    "first_observation": "2016-01-01T00:00:00",
+    "last_observation": "2021-12-31T23:00:00",
+    "monitoring_gap_days": 1008
+  },
+  "quality_checks": [
+    {
+      "check_name": "engineering_range_screen",
+      "layer": "fact",
+      "severity": "warn",
+      "status": "warn",
+      "affected_rows": 320,
+      "details": "Broad range screen from the reviewed metric catalog; this is not a regulatory threshold.",
+      "checked_at": "2026-07-13T02:01:54"
+    },
+    {
+      "check_name": "metric_series_present",
+      "layer": "fact",
+      "severity": "warn",
+      "status": "pass",
+      "affected_rows": 0,
+      "details": "A listed metric with no observations is kept visible as a coverage warning.",
+      "checked_at": "2026-07-13T02:01:54"
+    },
+    {
+      "check_name": "parseable_station_hour",
+      "layer": "staging",
+      "severity": "fail",
+      "status": "pass",
+      "affected_rows": 0,
+      "details": "Station-hour keys must parse from the publisher date and hour fields.",
+      "checked_at": "2026-07-13T02:01:54"
+    },
+    {
+      "check_name": "staging_not_empty",
+      "layer": "staging",
+      "severity": "fail",
+      "status": "pass",
+      "affected_rows": 449026,
+      "details": "At least one source row must be available after the source contract is checked.",
+      "checked_at": "2026-07-13T02:01:54"
+    },
+    {
+      "check_name": "station_name_present",
+      "layer": "staging",
+      "severity": "fail",
+      "status": "pass",
+      "affected_rows": 0,
+      "details": "A station-hour record cannot be modeled without a publisher station label.",
+      "checked_at": "2026-07-13T02:01:54"
+    },
+    {
+      "check_name": "unique_station_hour",
+      "layer": "staging",
+      "severity": "fail",
+      "status": "pass",
+      "affected_rows": 0,
+      "details": "Duplicate publisher rows would double-count measurements in the fact table.",
+      "checked_at": "2026-07-13T02:01:54"
+    }
+  ],
+  "range_screen": [
+    {
+      "metric_code": "radiation",
+      "metric_name": "Solar radiation",
+      "unit": "W/m2",
+      "minimum_value": 0.0,
+      "maximum_value": 2000.0,
+      "out_of_range_rows": 198,
+      "observed_min": -7.0,
+      "observed_max": -1.0
+    },
+    {
+      "metric_code": "humidity",
+      "metric_name": "Relative humidity",
+      "unit": "percent",
+      "minimum_value": 0.0,
+      "maximum_value": 100.0,
+      "out_of_range_rows": 63,
+      "observed_min": 101.0,
+      "observed_max": 107.0
+    },
+    {
+      "metric_code": "noise",
+      "metric_name": "Noise",
+      "unit": "dB",
+      "minimum_value": 0.0,
+      "maximum_value": 180.0,
+      "out_of_range_rows": 59,
+      "observed_min": 250.0,
+      "observed_max": 250.0
+    }
+  ],
+  "station_coverage": [
+    {
+      "station_name": "Avda. Francia",
+      "first_observation": "2016-01-01T00:00:00",
+      "last_observation": "2021-12-31T23:00:00",
+      "source_rows": 52608,
+      "distinct_hours": 52608,
+      "expected_hours": 52608,
+      "hourly_availability_pct": 100.0
+    },
+    {
+      "station_name": "Bulevard Sud",
+      "first_observation": "2016-01-01T00:00:00",
+      "last_observation": "2021-12-31T23:00:00",
+      "source_rows": 52608,
+      "distinct_hours": 52608,
+      "expected_hours": 52608,
+      "hourly_availability_pct": 100.0
+    },
+    {
+      "station_name": "Consellería Meteo",
+      "first_observation": "2016-01-01T00:00:00",
+      "last_observation": "2021-12-31T23:00:00",
+      "source_rows": 52608,
+      "distinct_hours": 52608,
+      "expected_hours": 52608,
+      "hourly_availability_pct": 100.0
+    },
+    {
+      "station_name": "Molí del Sol",
+      "first_observation": "2016-01-01T00:00:00",
+      "last_observation": "2021-12-31T23:00:00",
+      "source_rows": 43848,
+      "distinct_hours": 43848,
+      "expected_hours": 52608,
+      "hourly_availability_pct": 83.35
+    },
+    {
+      "station_name": "Nazaret Meteo",
+      "first_observation": "2020-01-01T00:00:00",
+      "last_observation": "2021-12-31T23:00:00",
+      "source_rows": 17544,
+      "distinct_hours": 17544,
+      "expected_hours": 17544,
+      "hourly_availability_pct": 100.0
+    },
+    {
+      "station_name": "Pista Silla",
+      "first_observation": "2016-01-01T00:00:00",
+      "last_observation": "2021-12-31T23:00:00",
+      "source_rows": 52608,
+      "distinct_hours": 52608,
+      "expected_hours": 52608,
+      "hourly_availability_pct": 100.0
+    },
+    {
+      "station_name": "Politécnico",
+      "first_observation": "2016-01-01T00:00:00",
+      "last_observation": "2021-12-31T23:00:00",
+      "source_rows": 52608,
+      "distinct_hours": 52608,
+      "expected_hours": 52608,
+      "hourly_availability_pct": 100.0
+    },
+    {
+      "station_name": "Puerto Moll Trans. Ponent",
+      "first_observation": "2021-01-01T00:00:00",
+      "last_observation": "2021-12-31T23:00:00",
+      "source_rows": 8760,
+      "distinct_hours": 8760,
+      "expected_hours": 8760,
+      "hourly_availability_pct": 100.0
+    },
+    {
+      "station_name": "Puerto Valencia",
+      "first_observation": "2017-01-01T00:00:00",
+      "last_observation": "2020-12-31T23:00:00",
+      "source_rows": 26304,
+      "distinct_hours": 26304,
+      "expected_hours": 35064,
+      "hourly_availability_pct": 75.02
+    },
+    {
+      "station_name": "Puerto llit antic Túria",
+      "first_observation": "2021-01-01T00:00:00",
+      "last_observation": "2021-12-31T23:00:00",
+      "source_rows": 8760,
+      "distinct_hours": 8760,
+      "expected_hours": 8760,
+      "hourly_availability_pct": 100.0
+    },
+    {
+      "station_name": "Valencia Centro",
+      "first_observation": "2018-01-11T00:00:00",
+      "last_observation": "2021-12-31T23:00:00",
+      "source_rows": 28162,
+      "distinct_hours": 28162,
+      "expected_hours": 34824,
+      "hourly_availability_pct": 80.87
+    },
+    {
+      "station_name": "Viveros",
+      "first_observation": "2016-01-01T00:00:00",
+      "last_observation": "2021-12-31T23:00:00",
+      "source_rows": 52608,
+      "distinct_hours": 52608,
+      "expected_hours": 52608,
+      "hourly_availability_pct": 100.0
+    }
+  ]
+}

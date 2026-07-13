@@ -1,0 +1,4 @@
+metric_code,metric_name,unit,minimum_value,maximum_value,out_of_range_rows,observed_min,observed_max
+radiation,Solar radiation,W/m2,0.0,2000.0,198,-7.0,-1.0
+humidity,Relative humidity,percent,0.0,100.0,63,101.0,107.0
+noise,Noise,dB,0.0,180.0,59,250.0,250.0

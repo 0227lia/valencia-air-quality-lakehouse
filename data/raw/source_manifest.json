@@ -1,0 +1,12 @@
+{
+  "bytes": 47877130,
+  "content_length": "47877130",
+  "content_type": "text/csv",
+  "etag": "\"1775110939.955603-47877130-1834750653\"",
+  "file_name": "air_quality_valencia.csv",
+  "last_modified": "Thu, 02 Apr 2026 06:22:19 GMT",
+  "retrieved_at": "2026-07-13T01:57:32.152908+00:00",
+  "sha256": "3b816c2dcd681d95434530ebb514c04f3a09e41edf8fe10814ec22193a96eeff",
+  "source_type": "official_public_distribution",
+  "source_url": "https://opendata.vlci.valencia.es/dataset/b5c2656c-6c1c-413d-a56e-549e52220502/resource/93438700-3338-4dbf-a8ff-1c6dca337cd9/download/rvvcca.-datos-horarios-valencia-2016-2021-curt-cas.csv"
+}

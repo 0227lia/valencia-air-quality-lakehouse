@@ -1,0 +1,7 @@
+check_name,layer,severity,status,affected_rows,details,checked_at
+engineering_range_screen,fact,warn,warn,320,Broad range screen from the reviewed metric catalog; this is not a regulatory threshold.,2026-07-13 02:01:54.032693
+metric_series_present,fact,warn,pass,0,A listed metric with no observations is kept visible as a coverage warning.,2026-07-13 02:01:54.032693
+parseable_station_hour,staging,fail,pass,0,Station-hour keys must parse from the publisher date and hour fields.,2026-07-13 02:01:54.032693
+staging_not_empty,staging,fail,pass,449026,At least one source row must be available after the source contract is checked.,2026-07-13 02:01:54.032693
+station_name_present,staging,fail,pass,0,A station-hour record cannot be modeled without a publisher station label.,2026-07-13 02:01:54.032693
+unique_station_hour,staging,fail,pass,0,Duplicate publisher rows would double-count measurements in the fact table.,2026-07-13 02:01:54.032693

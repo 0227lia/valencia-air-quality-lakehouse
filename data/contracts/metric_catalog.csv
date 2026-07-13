@@ -1,0 +1,23 @@
+metric_code,source_column,metric_name,unit,category,minimum,maximum
+pm1,PM1,PM1,ug/m3,pollutant,0,1000
+pm25,PM2.5,PM2.5,ug/m3,pollutant,0,1000
+pm10,PM10,PM10,ug/m3,pollutant,0,1500
+no,NO,Nitric oxide,ug/m3,pollutant,0,1500
+no2,NO2,Nitrogen dioxide,ug/m3,pollutant,0,1500
+nox,NOx,Nitrogen oxides,ug/m3,pollutant,0,2000
+o3,O3,Ozone,ug/m3,pollutant,0,1500
+so2,SO2,Sulfur dioxide,ug/m3,pollutant,0,1500
+co,CO,Carbon monoxide,mg/m3,pollutant,0,100
+wind_speed,Velocidad del viento,Wind speed,m/s,meteorology,0,80
+wind_direction,Dirección del viento,Wind direction,degrees,meteorology,0,360
+nh3,NH3,Ammonia,ug/m3,pollutant,0,1500
+c7h8,C7H8,Toluene,ug/m3,pollutant,0,1500
+c6h6,C6H6,Benzene,ug/m3,pollutant,0,1500
+noise,Ruido,Noise,dB,environment,0,180
+c8h10,C8H10,Xylene,ug/m3,pollutant,0,1500
+temperature,Temperatura,Temperature,C,meteorology,-30,60
+humidity,Humedad relativa,Relative humidity,percent,meteorology,0,100
+pressure,Presión,Pressure,hPa,meteorology,800,1200
+radiation,Radiación,Solar radiation,W/m2,meteorology,0,2000
+precipitation,Precipitación,Precipitation,mm,meteorology,0,500
+max_wind_speed,Velocidad máxima del viento,Maximum wind speed,m/s,meteorology,0,100
