@@ -12,6 +12,35 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
+from matplotlib.patches import Rectangle
+
+INK = "#0B2130"
+TEAL = "#0F766E"
+GREEN = "#247A68"
+BLUE = "#2F6BFF"
+CORAL = "#E85D45"
+AMBER = "#D28A1E"
+MUTED = "#597181"
+GRID = "#D6E0E5"
+PAPER = "#F4F7F6"
+WHITE = "#FFFFFF"
+
+
+def _apply_report_style() -> None:
+    plt.rcParams.update(
+        {
+            "font.family": "DejaVu Sans",
+            "font.size": 10,
+            "axes.titlesize": 13,
+            "axes.titleweight": "bold",
+            "axes.labelcolor": INK,
+            "axes.edgecolor": GRID,
+            "xtick.color": MUTED,
+            "ytick.color": MUTED,
+            "figure.facecolor": PAPER,
+            "axes.facecolor": WHITE,
+        }
+    )
 
 
 def _frame(connection: duckdb.DuckDBPyConnection, query: str) -> pd.DataFrame:
@@ -19,30 +48,33 @@ def _frame(connection: duckdb.DuckDBPyConnection, query: str) -> pd.DataFrame:
 
 
 def _save_station_scorecard(coverage: pd.DataFrame, checks: pd.DataFrame, destination: Path) -> None:
-    figure, (coverage_axis, checks_axis) = plt.subplots(
-        1,
-        2,
-        figsize=(15, 6.5),
-        gridspec_kw={"width_ratios": [1.25, 1]},
-    )
-    figure.patch.set_facecolor("#f7f8f5")
-    coverage_axis.set_facecolor("#f7f8f5")
-    checks_axis.set_facecolor("#f7f8f5")
+    _apply_report_style()
+    figure = plt.figure(figsize=(15, 7.4), dpi=170, facecolor=PAPER)
+    grid = figure.add_gridspec(1, 2, left=0.075, right=0.965, top=0.66, bottom=0.14, width_ratios=[1.18, 1], wspace=0.26)
+    coverage_axis = figure.add_subplot(grid[0, 0])
+    checks_axis = figure.add_subplot(grid[0, 1])
 
     ordered = coverage.sort_values("hourly_availability_pct", ascending=True)
+    availability = ordered["hourly_availability_pct"].astype(float)
+    bar_colors = [CORAL if value < 80 else AMBER if value < 95 else TEAL for value in availability]
+    coverage_axis.axvspan(0, 80, color="#FCE6E1", alpha=0.7, zorder=0)
+    coverage_axis.axvspan(80, 95, color="#FFF2D6", alpha=0.7, zorder=0)
+    coverage_axis.axvspan(95, 100, color="#E0F0EA", alpha=0.8, zorder=0)
     coverage_axis.barh(
         ordered["station_name"],
-        ordered["hourly_availability_pct"],
-        color="#1f6f78",
-        height=0.62,
+        availability,
+        color=bar_colors,
+        height=0.56,
+        zorder=2,
     )
     coverage_axis.set_xlim(0, 100)
-    coverage_axis.set_xlabel("Distinct station-hours / continuous station window (%)")
-    coverage_axis.set_title("Station-hour availability", loc="left", fontweight="bold", color="#16342b")
-    coverage_axis.grid(axis="x", color="#d8dfd8", linewidth=0.8)
+    coverage_axis.set_xlabel("Observed station-hours across each continuous station window (%)")
+    coverage_axis.set_title("Coverage by station window", loc="left", color=INK, pad=14)
+    coverage_axis.grid(axis="x", color=GRID, linewidth=0.8)
     coverage_axis.set_axisbelow(True)
     coverage_axis.spines[["top", "right", "left"]].set_visible(False)
-    for index, value in enumerate(ordered["hourly_availability_pct"]):
+    coverage_axis.tick_params(axis="y", length=0, pad=8)
+    for index, value in enumerate(availability):
         value = float(value)
         high_coverage = value >= 96
         coverage_axis.text(
@@ -52,56 +84,76 @@ def _save_station_scorecard(coverage: pd.DataFrame, checks: pd.DataFrame, destin
             va="center",
             ha="right" if high_coverage else "left",
             fontsize=9,
-            color="#f7f8f5" if high_coverage else "#16342b",
+            color=WHITE if high_coverage else INK,
+            weight="bold",
         )
 
     checks_axis.axis("off")
-    checks_axis.set_title("Data-quality control ledger", loc="left", fontweight="bold", color="#16342b")
+    checks_axis.set_xlim(0, 1)
+    checks_axis.set_ylim(0, 1)
+    checks_axis.set_title("Control ledger", loc="left", color=INK, pad=14)
     table_rows = checks[["check_name", "status", "affected_rows"]].copy()
     table_rows["status"] = table_rows["status"].str.upper()
-    table = checks_axis.table(
-        cellText=table_rows.values,
-        colLabels=["Control", "Status", "Rows"],
-        colWidths=[0.58, 0.2, 0.16],
-        cellLoc="left",
-        colLoc="left",
-        bbox=[0.0, 0.12, 1.0, 0.72],
+    row_height = 0.78 / max(len(table_rows), 1)
+    checks_axis.text(0.02, 0.94, "CONTROL", color=MUTED, fontsize=8.5, weight="bold")
+    checks_axis.text(0.72, 0.94, "STATUS", color=MUTED, fontsize=8.5, weight="bold")
+    checks_axis.text(0.94, 0.94, "ROWS", color=MUTED, fontsize=8.5, weight="bold", ha="right")
+    status_colors = {"PASS": GREEN, "WARN": AMBER, "FAIL": CORAL}
+    for index, row in table_rows.reset_index(drop=True).iterrows():
+        y_top = 0.89 - index * row_height
+        y_center = y_top - row_height / 2
+        checks_axis.plot([0.02, 0.98], [y_top, y_top], color=GRID, linewidth=0.8)
+        checks_axis.text(0.02, y_center, str(row["check_name"]), va="center", color=INK, fontsize=9)
+        status = str(row["status"])
+        color = status_colors.get(status, MUTED)
+        checks_axis.add_patch(Rectangle((0.71, y_center - 0.025), 0.12, 0.05, facecolor=color, edgecolor="none"))
+        checks_axis.text(0.77, y_center, status, va="center", ha="center", color=WHITE, fontsize=8, weight="bold")
+        checks_axis.text(0.94, y_center, f"{int(row['affected_rows']):,}", va="center", ha="right", color=INK, fontsize=9, weight="bold")
+    checks_axis.plot([0.02, 0.98], [0.89 - len(table_rows) * row_height, 0.89 - len(table_rows) * row_height], color=GRID, linewidth=0.8)
+
+    passed = int(table_rows["status"].eq("PASS").sum())
+    warnings = int(table_rows["status"].isin(["WARN", "FAIL"]).sum())
+    flagged_rows = int(table_rows.loc[table_rows["status"].ne("PASS"), "affected_rows"].sum())
+    median_coverage = float(coverage["hourly_availability_pct"].median())
+    kpis = [
+        ("STATION WINDOWS", f"{len(coverage):,}", "publisher station labels"),
+        ("MEDIAN COVERAGE", f"{median_coverage:.1f}%", "continuous-window availability"),
+        ("CONTROLS PASSED", f"{passed}/{len(table_rows)}", f"{warnings} warning or failure"),
+        ("FLAGGED CHECK ROWS", f"{flagged_rows:,}", "reported, never silently removed"),
+    ]
+    card_width = 0.21
+    for index, (label, value, note) in enumerate(kpis):
+        left = 0.075 + index * 0.225
+        figure.patches.append(Rectangle((left, 0.705), card_width, 0.11, transform=figure.transFigure, facecolor=WHITE, edgecolor=GRID, linewidth=0.8))
+        figure.text(left + 0.012, 0.785, label, color=TEAL, fontsize=8, weight="bold")
+        figure.text(left + 0.012, 0.742, value, color=INK, fontsize=19, weight="bold")
+        figure.text(left + 0.012, 0.716, note, color=MUTED, fontsize=7.5)
+
+    figure.text(0.075, 0.945, "VALENCIA AIR QUALITY LAKEHOUSE", color=TEAL, fontsize=10, weight="bold")
+    figure.text(0.075, 0.885, "Data quality that can be audited", color=INK, fontsize=24, weight="bold")
+    figure.text(0.075, 0.845, "Station-window observability and executable controls from the committed DuckDB marts.", color=MUTED, fontsize=11)
+    figure.text(
+        0.075,
+        0.055,
+        "Coverage measures distinct station-hours within each station's continuous window. Range screens are engineering checks, not regulatory compliance thresholds.",
+        color=MUTED,
+        fontsize=8.8,
     )
-    table.auto_set_font_size(False)
-    table.set_fontsize(8.7)
-    for (row, column), cell in table.get_celld().items():
-        cell.set_edgecolor("#d8dfd8")
-        if row == 0:
-            cell.set_facecolor("#16342b")
-            cell.get_text().set_color("white")
-            cell.get_text().set_weight("bold")
-        elif column == 1:
-            status = str(table_rows.iloc[row - 1]["status"])
-            cell.set_facecolor({"PASS": "#dcefe2", "WARN": "#fff0c4", "FAIL": "#f8d5d2"}.get(status, "white"))
-    checks_axis.text(
-        0,
-        0.02,
-        "Range screens are engineering checks, not regulatory compliance thresholds.",
-        transform=checks_axis.transAxes,
-        fontsize=8.5,
-        color="#465451",
-    )
-    figure.suptitle("Valencia Air Quality Lakehouse | Observability scorecard", x=0.06, ha="left", fontsize=15, fontweight="bold", color="#112722")
-    figure.tight_layout(rect=(0, 0.02, 1, 0.93))
-    figure.savefig(destination, dpi=180, bbox_inches="tight", facecolor=figure.get_facecolor())
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    figure.savefig(destination, dpi=180, bbox_inches="tight", facecolor=PAPER)
     plt.close(figure)
 
 
 def _save_completeness_heatmap(completeness: pd.DataFrame, destination: Path) -> None:
+    _apply_report_style()
     pivot = completeness.pivot(index="metric_code", columns="station_name", values="completeness_pct")
     pivot = pivot.sort_index().sort_index(axis=1)
     figure, axis = plt.subplots(figsize=(13.5, 9))
-    figure.patch.set_facecolor("#f7f8f5")
-    axis.set_facecolor("#f7f8f5")
+    figure.patch.set_facecolor(PAPER)
     image = axis.imshow(pivot.to_numpy(), aspect="auto", cmap="YlGnBu", vmin=0, vmax=100)
     axis.set_xticks(range(len(pivot.columns)), labels=pivot.columns, rotation=35, ha="right")
     axis.set_yticks(range(len(pivot.index)), labels=pivot.index)
-    axis.set_title("Measurement completeness by station and metric", loc="left", fontweight="bold", color="#16342b", pad=14)
+    axis.set_title("Measurement completeness by station and metric", loc="left", color=INK, pad=14)
     axis.set_xlabel("Publisher station label")
     axis.set_ylabel("Versioned metric catalog")
     for row in range(len(pivot.index)):
@@ -115,7 +167,7 @@ def _save_completeness_heatmap(completeness: pd.DataFrame, destination: Path) ->
                     ha="center",
                     va="center",
                     fontsize=7,
-                    color="#f7f8f5" if value >= 60 else "#16342b",
+                    color=WHITE if value >= 60 else INK,
                 )
     colorbar = figure.colorbar(image, ax=axis, shrink=0.85, pad=0.02)
     colorbar.set_label("Observed values / station-hour rows (%)")
@@ -125,10 +177,10 @@ def _save_completeness_heatmap(completeness: pd.DataFrame, destination: Path) ->
 
 
 def _save_pollutant_trends(monthly_trends: pd.DataFrame, destination: Path) -> None:
+    _apply_report_style()
     figure, axis = plt.subplots(figsize=(14, 6.5))
-    figure.patch.set_facecolor("#f7f8f5")
-    axis.set_facecolor("#f7f8f5")
-    colors = {"pm10": "#d1495b", "no2": "#1f6f78", "o3": "#d89922"}
+    figure.patch.set_facecolor(PAPER)
+    colors = {"pm10": CORAL, "no2": TEAL, "o3": AMBER}
     labels = {"pm10": "PM10", "no2": "NO2", "o3": "O3"}
     for metric_code, frame in monthly_trends.groupby("metric_code"):
         axis.plot(
@@ -138,9 +190,9 @@ def _save_pollutant_trends(monthly_trends: pd.DataFrame, destination: Path) -> N
             color=colors.get(metric_code, "#465451"),
             linewidth=2.1,
         )
-    axis.set_title("Monthly mean of station-level daily means", loc="left", fontweight="bold", color="#16342b", pad=12)
+    axis.set_title("Monthly mean of station-level daily means", loc="left", color=INK, pad=12)
     axis.set_ylabel("Daily mean (ug/m3)")
-    axis.grid(axis="y", color="#d8dfd8", linewidth=0.8)
+    axis.grid(axis="y", color=GRID, linewidth=0.8)
     axis.set_axisbelow(True)
     axis.spines[["top", "right"]].set_visible(False)
     axis.legend(frameon=False, ncols=3, loc="upper right")
@@ -150,7 +202,7 @@ def _save_pollutant_trends(monthly_trends: pd.DataFrame, destination: Path) -> N
         "Descriptive aggregation only. Lines do not establish a health threshold, trend cause or regulatory status.",
         transform=axis.transAxes,
         fontsize=8.8,
-        color="#465451",
+        color=MUTED,
     )
     figure.tight_layout()
     figure.savefig(destination, dpi=180, bbox_inches="tight", facecolor=figure.get_facecolor())
